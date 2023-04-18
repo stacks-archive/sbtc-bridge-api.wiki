@@ -1,4 +1,4 @@
-The purpose of the Bridge API is to collect information from various blockchain sources, aggregate it into a local no sql data base and make it available to the sBTC Bridge Client application - and other applications that may find a use for this data.
+The purpose of the sBTC Bridge API is to collect information from various blockchain sources, aggregate it into a local no sql data base and make it available to the sBTC Bridge Client application - and other applications that may find a use for this data.
 
 The data relates to user initiated sBTC operations;
 
